@@ -13,5 +13,5 @@ Our team planned and built a robot concept for cleaning public spaces, alongside
 ## Group project credit
 This was a school group project. The project was completed by a team; my contributions are listed above.
 ## Project links
-- [RoboClean project PDF](school-project-materials/20RoboClean-Project.pdf)
-- [App screens PDF](school-project-materials/20RoboClean-App-Screens.pdf)
+- [RoboClean project PDF](school-project-materials/RoboClean-Project.pdf)
+- [App screens PDF](school-project-materials/RoboClean-App-Screens.pdf)
